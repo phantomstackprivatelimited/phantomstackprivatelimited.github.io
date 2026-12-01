@@ -1,0 +1,8 @@
+PHANTOM STACK (PRIVATE) LIMITED
+
+1. GitHub par ZIP ke ANDAR ki saari files upload karna.
+2. Website: index.html; Privacy: privacy.html
+3. Games / email / texts: content.js
+4. Privacy: privacy-content.js
+5. Logo: assets/logo.svg replace karna.
+6. Full Roman Urdu instructions: README.md
